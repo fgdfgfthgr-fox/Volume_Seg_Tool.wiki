@@ -9,7 +9,7 @@ Here, I am going to demonstrate how to train the network with the image files in
 
 The example dataset is a scale down version of the [Kasthuri++ Mitochondria Segmentation Dataset](https://casser.io/connectomics/). Mitochondria annotations of the dense mammalian neuropil from somatosensory cortex, acquired using serial section electron microscopy (ssEM).
 
-The original dimension are 1463 × 1613 × 85vx (train) and 1334 × 1553 × 75vx (validation) with a resolution of 3 × 3 × 30nm per voxel. However, we are using a scaled down version of it with a resolution of 7.5 × 7.5 × 30nm per voxel.
+The original dimension is 1463 × 1613 × 85vx (train) and 1334 × 1553 × 75vx (validation) with a resolution of 3 × 3 × 30nm per voxel. However, we are using a scaled-down version of it with a resolution of 7.5 × 7.5 × 30nm per voxel.
 
 Training Data:
 
@@ -37,9 +37,9 @@ We tick training, validation and predict.
 We tick this on as it gives us more idea of the training process.
 ## Predict Settings
 ### Depth of each Patch (px)
-We should change it to 32 or 64 as our predict image is only 75 layers deep.
+We should change it to 32 or 64 as our prediction image is only 75 layers deep.
 ## Model Architecture
-We choose "UnetBasic" as it should be sufficient for our task.
+We choose "UnetBasic" as it should be sufficient for our task. Sometimes it can be unstable, and if that's the case, choose "HalfUNetBasic".
 ## Base Channel Count
 We can reduce the channel count to 4 as it's a simple task, and this will speed up the training.
 ## Z resolution to XY resolution ratio
@@ -54,10 +54,21 @@ We could save the trained model, but it's unnecessary for this demonstration.
 # Start Workflow
 Click the "Start Workflow" button at the bottom of the GUI.
 
-You would not see any thing happen in the GUI, but your terminal should show something like this:
+You would not see anything happen in the GUI, but your terminal should show something like this:
 
 ![terminal_output](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/fd2f5405-87a1-468a-9c11-49557b62aa2c)
 
 The network has been created and is training. A web browser page should also automatically opens up for the Tensorboard, but if it doesn't, you could just open http://localhost:6006/ by yourself.
 
-(The rest is WIP)
+On Tensorboard, you should see figures like this:
+
+![training stats](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/5959a41e-9131-4d5d-a74c-92b4fa2528f1)
+![val stats](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/55347856-b60b-4461-a118-98fb0717e71f)
+
+# Checkout the result
+With default settings, the result will be saved as Datasets/result/Mask_image.tif
+By opening it as a model in Microscopy Image Browser:
+
+![output](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/08871fa0-0b3f-4c1c-a11a-e78530571b8e)
+
+The segmentation is far from perfect, but that's because we only trained it for very limit amount of epochs. Train it for more epochs can greatly improve the result.
