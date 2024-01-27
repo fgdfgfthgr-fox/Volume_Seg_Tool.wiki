@@ -15,6 +15,10 @@ This tool works by randomly cropping patches from your training images and feed 
 
 These are the depth, height and width size of the cropped patches, in pixels. They should be smaller than the training image.
 
+How big should you select, though? In my opinion it should be at least twice the size of the average size of your feature of interest. But larger is always better.
+
+However large patch size consumes significantly more VRAM and are slower to train, so you shouldn't set it too large either.
+
 ### Vertical and Horizontal Flips
 Self Explanatory.
 Note the depth wise flip is not available at the moment.
