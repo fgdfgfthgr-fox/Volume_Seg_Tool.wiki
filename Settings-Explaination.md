@@ -84,6 +84,14 @@ The additional gain in height and width of the patches. In pixels. Helps smooth 
 The actual height and width of each patch is hw_size + 2 * hw_overlap. Same goes for depth.
 ## Expansion in Depth for each Patch (px)
 Same as above but for depth.
+## Enable Test-Time Augmentation for xy dimension
+![pipeline](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/7ec0fd6c-48d1-434d-9e5c-660fd73f99ac)
+
+If enabled, will horizontally and vertically flip the prediction image and generate 4 copies (original, h fliped, v fliped, h+v fliped)
+
+These augmented images are then passed into the model. The output probability maps are applied via the corresponding reverse transformation and combined.
+
+Can increase prediction accuracy at the expense of 4x time taken for prediction. (which is generally worth it)
 
 # Model Architecture
 How the network will be structured, in most of case UNetBasic or UNetResidualBottleneck should be sufficient.
@@ -94,5 +102,3 @@ Different architecture works better for different kinds of dataset. But we do no
 
 # Csv File for Data Augmentation Settings
 Path to the file which containing all the parameters for data augmentation.
-
-(WIP: Another page to explain what each parameter mean)
