@@ -28,20 +28,9 @@ Note that if the validation is not enabled, the script will use train dataset lo
 ## Batch Size
 The number of samples to learn at once. Larger often trains faster and give more accurate results, but require more VRAM.
 
-In most of cases, a batch size of 1 is sufficient.
+In most of cases, a batch size of 1 is sufficient. As a rule of thumb, if you have more than 12GB of VRAM, you can consider increase it to 2.
 
 If you are using residual architecture, it's better to leave it as 1 as there has been report where higher batch size could degrade performance in this architecture.
-
-## Initial Learning Rate
-How much the network is going to change with each given sample. Too high could make the training unstable and stuck in local minimal, while too low could make the training slow and stuck in local minimal.
-
-Default is 0.001. You rarely needs to go below it. But if you are using large batch size or large patch size, you could tune it up a bit.
-
-## Learning Rate Decay Patience
-Reduce learning rate by half when this number of epochs has passed and there's no decrease in loss.
-
-## Minimal Learning Rate
-The learning rate will never drop pass this value.
 
 ## Maximal Number of Epochs
 The number of epochs which the network will be trained for, the larger it is, the longer the training takes.
