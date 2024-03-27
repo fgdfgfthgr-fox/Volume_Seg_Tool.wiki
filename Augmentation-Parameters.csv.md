@@ -8,7 +8,8 @@ When number (and size) of images to train the network are few, the network could
 By apply various techniques including crop, flip, rotation and so on, you can generate many variations of your training images, which helps to overcome the over-fit issue.
 
 # Available Settings:
-![Augmentations CSV](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/fbb48dc9-2477-41bc-a297-219756e64af7)
+![Augmentations CSV](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/b72311d1-fd97-489b-b31a-6eb5c712a9b5)
+
 
 ### Image Depth, Height and Width
 This tool works by randomly cropping patches from your training images and feed those patches to the network.
@@ -31,9 +32,7 @@ Note this won't affect the size of each cropped patches. It works by multiply th
 Lower than 1 is zoom in, while higher than one is zoom out.
 
 ### Gaussian Blur
-Apply 3D Gaussian blur. Its value is the kernel size, higher than 3 could slow down augmentation process significantly.
-
-The sigma is automatically calculated in the way same as [torchvision.transforms.functional.gaussian_blur()](https://pytorch.org/vision/main/generated/torchvision.transforms.functional.gaussian_blur.html), which is sigma = 0.3 * ((kernel_size - 1) * 0.5 - 1) + 0.8
+Apply 3D Gaussian blur. Its low bound and high bound refers to the range of sigma of the blur. While its value is the kernel size, higher than 3 could slow down augmentation process significantly.
 
 ### Adjust Contrast/Gamma/Brightness
 Self Explanatory.
