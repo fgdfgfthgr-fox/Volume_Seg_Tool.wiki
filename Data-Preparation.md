@@ -15,6 +15,9 @@ Example (only showing the top most slice):
 ![Training Image](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/5ad98972-757e-4087-903b-a01fb9fef1be)
 
 ## Training and Validation Image Labels
+![Semantic-segmentation-left-and-Instance-segmentation-right-8](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/4de86a1e-5e1d-4777-a915-c152a15b2e5a)
+
+Left: Semantic segmentation. Right: Instance segmentation.
 ### Semantic Segmentation (Fully Labelled)
 8bit or 16bit greyscale 3D tif image, have the same spatial size as the corresponding image file. The file name should start with "Labels_".
 
