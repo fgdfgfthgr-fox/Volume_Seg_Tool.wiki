@@ -56,6 +56,19 @@ Sparsely Labelled: value of 0 is unlabelled, value of 1 is foreground, value of 
 
 Note: Sparsely Labelled data is unsupported in Instance Segmentation Mode.
 
+## Width of contour (outward)
+This setting only appear in instance segmentation mode. It determines the width of the contour between objects in the generated contour maps. 
+
+It's default to 1, but if the image has very high resolution, it's safe to increase it to 2 for better performance. You should check what the cached contour map in the "generated_contour_maps" folder look like, to determine the suitable value.
+
+Same data:
+
+![contourwidth1](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/b2dd3fff-dcef-4a6d-83b7-eb6328a9f417)
+Width = 1
+
+![contourwidth2](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/335f331e-7374-49e5-94f0-5af50406dd80)
+Width = 2
+
 # Validation and Test Settings
 ## Dataset Mode
 Same as Training Settings
