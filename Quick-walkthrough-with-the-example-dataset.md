@@ -33,21 +33,24 @@ We stay at Semantic Mode as our data does not differentiate between different mi
 ## Workflows to enable
 We tick training, validation and predict.
 ![workflow boxes](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/7b13d2a0-6362-4a33-b5a1-a174ace3cbf2)
-## Enable Tensorboard Logging
-We tick this on as it gives us more idea of the training process.
-## Predict Settings
-### Depth of each Patch (px)
-We should change it to 32 or 64 as our prediction image is only 75 layers deep.
+## Dataset Information
+Based on visual inspection of the data, a "Size to spot feature" of around 85 is selected. Since 30/7.5=4, we enter 4 for the "Z-resolution to XY-resolution ratio"
+
+We do not have unsupervised learning sample, so we don't tick the "Enable Unsupervised Learning" option.
+## Validation Settings
+Don't need to touch anything here.
+## Training Setting
+We tick "Pairing positive and negative samples" since we do have large blank area in our training example.
+We also want to tick "Enable Tensorboard Logging" as it gives us more idea of the training process.
+The Training Duration can be left to short since it's just for demonstration. In most other times you want to set to long.
 ## Model Architecture
-We choose "UnetBasic" as it should be sufficient for our task. Sometimes it can be unstable, and if that's the case, choose "HalfUNetBasic".
+We choose "UNetResidual_(Recommended)" as it should be sufficient for our task.
 ## Base Channel Count
-We can reduce the channel count to 4 as it's a simple task, and this will speed up the training.
-## Z resolution to XY resolution ratio
-Since our data has a resolution of 7.5 × 7.5 × 30nm, we should enter "4" as 30 / 7.5 = 4.
+We can reduce the channel count to 4 as it's a simple task for demostation, and this will speed up the training.
 ## Visualising training progress on the fly
 Tick the "Enable Visualisation" Box as we want to use the Mid-visualiser Data.
-## Save Trained Model Weight
-We could save the trained model, but it's unnecessary for this demonstration.
+## Save Trained Model
+Remember to set the model filename and path.
 
 **You don't need to touch the rest of settings as they are already configured for this example dataset.**
 
