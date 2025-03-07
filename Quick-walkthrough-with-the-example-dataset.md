@@ -46,7 +46,7 @@ The Training Duration can be left to short since it's just for demonstration. In
 ## Model Architecture
 We choose "UNetResidual_(Recommended)" as it should be sufficient for our task.
 ## Base Channel Count
-We can reduce the channel count to 4 as it's a simple task for demostation, and this will speed up the training.
+We can reduce the channel count to 4 as it's a simple task for demostation, and this will speed up the training. You can also click the "Automatically find the largest channel count" button, which will probably yield a much larger number.
 ## Visualising training progress on the fly
 Tick the "Enable Visualisation" Box as we want to use the Mid-visualiser Data.
 ## Save Trained Model
