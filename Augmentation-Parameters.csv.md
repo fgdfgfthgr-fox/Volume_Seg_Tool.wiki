@@ -10,7 +10,7 @@ By apply various techniques including crop, flip, rotation and so on, you can ge
 Most of the time you don't need to modify the augmentation.csv file. VST included `Augmentation Parameters Anisotropic.csv` and `Augmentation Parameters Isotropic` should be sufficient.
 
 # Available Settings:
-![augparacsv](https://github.com/user-attachments/assets/4199f5a1-b486-42a5-9b2d-8286f8abd656)
+![AugCsv](https://github.com/user-attachments/assets/ce6a1124-c892-454d-9536-51b5b22c70ea)
 
 
 
