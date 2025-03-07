@@ -27,22 +27,13 @@ Note that if the validation is not enabled, the script will use train dataset lo
 
 # Dataset Information
 ## Size to spot feature
+Please read the description on the GUI.
 Note that setting this too high (>256) could consumes significantly more VRAM and are slower to train.
 
 # Training Settings
 
-## Maximal Number of Epochs
-An epoch is done when all samples from the dataset are processed once.
-
-## Train Multiplier (Repeats)
-Because a validation epoch is performed after each training epoch, if there's only a few training images, the validation can become unnecessarily frequent and slowdown the overall training process.
-
-Hence, you can set Train Multiplier to a higher value to reduce the frequency of validation.
-
-## Enable Tensorboard Logging
-If enabled, all the important stats during training will be recorded onto Tensorboard, a visualization tool.
-
-Tensorboard will also be automatically activated when the training starts.
+## Pair positive and negative samples
+Tick this if your training data contain large areas that doesn't have any foreground object, or large areas that doesn't have any background object.
 
 ## Dataset Mode
 Determines the format required for the manual image labels for training.
@@ -84,14 +75,10 @@ The additional gain in height and width of the patches. In pixels. Helps smooth 
 The actual height and width of each patch is hw_size + 2 * hw_overlap. Same goes for depth.
 ## Expansion in Depth for each Patch (px)
 Same as above but for depth.
-## Enable Test-Time Augmentation for xy dimension
-![pipeline](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/7ec0fd6c-48d1-434d-9e5c-660fd73f99ac)
+## Use distance transform watershed for instance segmentation.
+Because instance segmentation is achieved by predicting a contour map, and it's quite often those contour map would have holes in them. Those holes will cause objects not being properly seperated. By using distance transform watershed, this problem can be avoided. However it's much slower, uses much more CPU RAM, and can cause (severe) over-segmentation if the dynamic is not high enough.
 
-If enabled, will horizontally and vertically flip the prediction image and generate 4 copies (original, h fliped, v fliped, h+v fliped)
-
-These augmented images are then passed into the model. The output probability maps are applied via the corresponding reverse transformation and combined.
-
-Can increase prediction accuracy at the expense of 4x time taken for prediction. (which is generally worth it)
+Still, it's easier to merge objects than to seperate them, so it's helpful in some cases to tick it.
 
 # Csv File for Data Augmentation Settings
 Path to the file which containing all the parameters for data augmentation.
