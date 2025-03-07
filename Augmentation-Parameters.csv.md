@@ -7,8 +7,10 @@ When number (and size) of images to train the network are few, the network could
 
 By apply various techniques including crop, flip, rotation and so on, you can generate many variations of your training images, which helps to overcome the over-fit issue.
 
+Most of the time you don't need to modify the augmentation.csv file. VST included `Augmentation Parameters Anisotropic.csv` and `Augmentation Parameters Isotropic` should be sufficient.
+
 # Available Settings:
-![augparacsv](https://github.com/user-attachments/assets/27415f73-531c-4128-a9a8-14cbade4b51e)
+![augparacsv](https://github.com/user-attachments/assets/4199f5a1-b486-42a5-9b2d-8286f8abd656)
 
 
 
@@ -16,9 +18,6 @@ By apply various techniques including crop, flip, rotation and so on, you can ge
 Rotate the image at xy/xz/yz plane respectively, with a random angle between Low Bound and High Bound.
 
 Note if your images are anisotropic (depth resolution is different to xy resolution), you should not enable xz/yz plane rotation.
-
-### Vertical and Horizontal and Depth Flips
-Self Explanatory.
 
 ### Rescaling (Zoom in or out)
 Each cropped patch can be randomly scaled with a scale factor between Low Bound and High Bound. 
@@ -30,14 +29,20 @@ Lower than 1 is zoom in, while higher than one is zoom out.
 ### Edge Replicate Pad
 Crops the input tensors to a smaller version, and replicate pad the lost region. Do not turn this on, this is just for testing purpose.
 
-### Gaussian Blur
-Apply 3D Gaussian blur. Its low bound and high bound refers to the range of sigma of the blur. While its value is the kernel size, higher than 3 could slow down augmentation process significantly.
-
-### Adjust Contrast/Gamma/Brightness
+### Vertical and Horizontal and Depth Flips
 Self Explanatory.
 
 ### Simulate Low Resolution
 Simulate lower imaging resolution by down-sampling using nearest-neighbor interpolation and then up-sampling using cubic interpolation.
+
+### Gaussian Noise
+Add Gaussian noise with a mean of 0 and a std of 1, with a strength between low bound and high bound.
+
+### Gaussian Blur
+Apply 3D Gaussian blur. Its low bound and high bound refers to the range of sigma of the blur. While its value is the kernel size, higher than 3 could slow down augmentation process significantly.
+
+### Adjust Contrast/Gamma/Brightness
+Self Explanatory. Do note that since the images are normalised to have a mean of 0 and std of 1, changing contrast is actually just multiplying the image by a value; changing gamma is first scale image to be between 0 and 1, apply gamma adjustment, then scale back; changing brightness is just add value to the entire image.
 
 ### Gradient Gamma/Contrast
 Apply gamma or contrast adjustment to with a gradient pattern. From Low Bound at one (random) side of the image to High Bound at the opposite side of the image.
