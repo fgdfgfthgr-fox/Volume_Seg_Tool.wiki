@@ -42,6 +42,8 @@ Don't need to touch anything here.
 ## Training Setting
 We tick "Pairing positive and negative samples" since we do have large blank area in our training example.
 The Training Duration can be left to short since it's just for demonstration. In most other times you want to set to long.
+## Calculate Training Repeats and Epoches!
+Click on this button before continue.
 ## Model Architecture
 We choose "UNetResidual_(Recommended)" as it should be sufficient for our task.
 ## Base Channel Count
