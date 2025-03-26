@@ -1,3 +1,3 @@
-How VST implement unsupervised learning is to try reduce the entropy of network's output on unsupervised samples. Most of times it helps, but c**ertain samples doesn't like unsupervised learning enabled**.
+How VST implement unsupervised learning is to try reduce the entropy of network's output on unsupervised samples. Most of times it helps, but **certain samples doesn't like unsupervised learning enabled**.
 
 If you are observing the validation dice score reduces quickly after the validation samples kicks into play, or the segmentation result is really bad despite a good training dice score (in case you did not enable validation component), try disable the unsupervised learning.
