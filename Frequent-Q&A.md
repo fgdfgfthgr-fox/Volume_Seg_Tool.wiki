@@ -5,3 +5,6 @@ The ratio of Training to Validation sample (in terms of volumes, not the number 
 
 ### It's running very slowly on my computer!
 Are you using AMD graphic card on Windows? AMD uses ROCm backend which doesn't support Windows Yet. You should use Linux instead.
+
+### 'Value 0 is less than minimum value 1.' Error
+You forgot to press the 'Calculate Training Repeats and Epoches!' button.
