@@ -1,4 +1,4 @@
-This tool use a csv file for storing the parameters of image augmentations.
+This tool use two csv files for storing the parameters of image augmentations. One for isotropic resolution dataset while the other one for anisotropic (default).
 
 # What's image augmentation?
 A technique to expand the variety of dataset.
