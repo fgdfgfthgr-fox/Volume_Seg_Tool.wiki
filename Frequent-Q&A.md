@@ -16,3 +16,6 @@ Still, that require your each individual image to be smaller than your system me
 
 ### Can I delete these "zarr_preprocessed", "tiff_preprocessed" folders?
 Yes you can. It just mean VST would needs to regenerate them again if needed.
+
+### The dice score for contour stays at 0 during training!
+This could happen if your "Base Channel Count" is set to be fewer than 8. The network does not have enough capacity to output both the object map and the contour map.
