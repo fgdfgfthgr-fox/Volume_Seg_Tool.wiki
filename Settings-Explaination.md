@@ -32,6 +32,10 @@ Note that setting this too high (>256) could consumes significantly more VRAM an
 
 # Training Settings
 
+## Offload training dataset to disk
+If this setting is clicked, VST will first load the training images one at a time, and save them as zarr files in the "zarr_preprocessed" folder under 
+your training folder. During training, VST will load from the zarr files. Which uses far less system memory if the training datasets are large.
+
 ## Pair positive and negative samples
 Tick this if your training data contain large areas that doesn't have any foreground object, or large areas that doesn't have any background object.
 
