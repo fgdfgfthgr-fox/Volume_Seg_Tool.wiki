@@ -8,3 +8,11 @@ Are you using AMD graphic card on Windows? AMD uses ROCm backend which doesn't s
 
 ### 'Value 0 is less than minimum value 1.' Error
 You forgot to press the 'Calculate Training Repeats and Epoches!' button.
+
+### Running out of system memory during training/predicting
+It happens if the file size of your dataset is larger than your system memory. Check the "Offload xxx dataset to disk" options in the WebUI can help.
+
+Still, that require your each individual image to be smaller than your system memory.
+
+### Can I delete these "zarr_preprocessed", "tiff_preprocessed" folders?
+Yes you can. It just mean VST would needs to regenerate them again if needed.
