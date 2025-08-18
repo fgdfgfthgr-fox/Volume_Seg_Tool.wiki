@@ -10,6 +10,8 @@ Can have isotropic or anisotropic resolution. But xy dimension should have the s
 
 There is no upper size limit on the training image, as the tool work by feeding the network with small randomly cropped patches of each training image.
 
+Only note that each individual training image should be smaller than your system memory, or VST won't be able to load them! (But the combined total can be larger)
+
 Example (only showing the top most slice):
 
 ![Training Image](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/5ad98972-757e-4087-903b-a01fb9fef1be)
