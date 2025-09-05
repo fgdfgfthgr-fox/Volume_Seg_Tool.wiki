@@ -19,3 +19,5 @@ Yes you can. It just mean VST would needs to regenerate them again if needed.
 
 ### The dice score for contour stays at 0 during training!
 This could happen if your "Base Channel Count" is set to be fewer than 8. The network does not have enough capacity to output both the object map and the contour map.
+
+If your base channel is high and it still stays at 0, be patient, the contour learns much more slowly.
