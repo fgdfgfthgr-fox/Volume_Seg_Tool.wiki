@@ -21,3 +21,6 @@ Yes you can. It just mean VST would needs to regenerate them again if needed.
 This could happen if your "Base Channel Count" is set to be fewer than 8. The network does not have enough capacity to output both the object map and the contour map.
 
 If your base channel is high and it still stays at 0, be patient, the contour learns much more slowly.
+
+### "insufficient bit-depth in requested output type"
+Did you not trained for long enough? This happens when the image in instance segmentation finds more than 65535 objects, which could be because the model is not sufficiently trained.
