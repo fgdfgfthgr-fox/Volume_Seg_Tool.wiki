@@ -23,9 +23,9 @@ You might have noticed the image.tif in the predict folder is exactly the same a
 
 Mid-visualiser Data:
 
-<img width="1597" height="978" alt="image" src="https://github.com/user-attachments/assets/b418bd9c-f0e6-4b18-a453-c9d7238c08a3" />
+<img width="1621" height="863" alt="image" src="https://github.com/user-attachments/assets/8b143755-20e3-4d14-8f83-9257c76a18d5" />
 
-What we have here is a 160 x 160 x 48vx stack for visualising the network's output on the fly. This does not function as validation data.
+What we have here is a 144 x 144 x 40vx stack for visualising the network's output on the fly. This does not function as validation data.
 
 # Configuration:
 ## Segmentation Mode
@@ -34,7 +34,7 @@ We stay at Semantic Mode as our data does not differentiate between different mi
 We tick training, validation and predict.
 ![workflow boxes](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/7b13d2a0-6362-4a33-b5a1-a174ace3cbf2)
 ## Dataset Information
-Based on visual inspection of the data, a "Size to spot feature" of 1000 is selected. Since 30/7.5=4, we enter 4 for the "Z-resolution to XY-resolution ratio".
+Based on visual inspection of the data, a "Size to spot feature" of 100 is selected. Since 30/7.5=4, we enter 4 for the "Z-resolution to XY-resolution ratio".
 
 We do not have unsupervised learning sample, so we don't tick the "Enable Unsupervised Learning" option.
 ## Validation Settings
