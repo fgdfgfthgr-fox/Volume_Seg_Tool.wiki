@@ -41,7 +41,7 @@ We do not have unsupervised learning sample, so we don't tick the "Enable Unsupe
 Don't need to touch anything here.
 ## Training Setting
 We tick "Pairing positive and negative samples" since we do have large blank area in our training example.
-The Training Duration can be left to short since it's just for demonstration. In most other times you want to set to long.
+The Training Duration can be left to short since it's just for demonstration. In most other times you want to set to medium to long.
 ## Calculate Training Repeats and Epoches!
 Click on this button before continue.
 ## Model Architecture
@@ -58,19 +58,19 @@ Click the "Start Workflow" button at the bottom of the GUI.
 
 You would not see anything happen in the GUI, but your terminal should show something like this:
 
-![terminal_output](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/fd2f5405-87a1-468a-9c11-49557b62aa2c)
+<img src="https://github.com/user-attachments/assets/8a3f83a7-ac81-48bb-8ff5-3b12ab6f1f7c" />
 
 The network has been created and is training. A web browser page should also automatically opens up for the Tensorboard, but if it doesn't, you could just open http://localhost:6006/ by yourself.
 
 On Tensorboard, you should see figures like this:
 
-![training stats](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/5959a41e-9131-4d5d-a74c-92b4fa2528f1)
-![val stats](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/55347856-b60b-4461-a118-98fb0717e71f)
+<img src="https://github.com/user-attachments/assets/1b60280a-1620-4eb3-ae9d-ed1de0a9ee26" />
+<img src="https://github.com/user-attachments/assets/e02d4bb6-90eb-4952-8cd0-c54727686c60" />
 
 # Checkout the result
 With default settings, the result will be saved as Datasets/result/Mask_image.tif
 By opening it as a model in Microscopy Image Browser:
 
-![output](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/08871fa0-0b3f-4c1c-a11a-e78530571b8e)
+<img src="https://github.com/user-attachments/assets/67b0657c-a9c3-4809-a284-00d944dc54a8" />
 
-The segmentation is far from perfect, but that's because we only trained it for very limit amount of epochs. Train it for more epochs can greatly improve the result.
+The segmentation is not perfect, but that's because we only trained it for very limit amount of epochs. Setting the Training Duration to medium to long can significantly improve the result by giving more time for learning rate to go down.
