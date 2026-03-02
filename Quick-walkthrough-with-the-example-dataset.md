@@ -23,7 +23,7 @@ You might have noticed the image.tif in the predict folder is exactly the same a
 
 Mid-visualiser Data:
 
-<img width="1621" height="863" alt="image" src="https://github.com/user-attachments/assets/8b143755-20e3-4d14-8f83-9257c76a18d5" />
+<img src="https://github.com/user-attachments/assets/8b143755-20e3-4d14-8f83-9257c76a18d5" />
 
 What we have here is a 144 x 144 x 40vx stack for visualising the network's output on the fly. This does not function as validation data.
 
