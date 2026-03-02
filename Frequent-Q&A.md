@@ -19,3 +19,6 @@ Yes you can. It just mean VST would needs to regenerate them again if needed.
 
 ### "insufficient bit-depth in requested output type"
 Did you not trained for long enough? This happens when the image in instance segmentation finds more than 65535 objects, which could be because the model is not sufficiently trained.
+
+### I can't load the network I trained! (with UnpicklingError)
+In the "Dataset Information" Tab you need to enter the exact same values for "Size to spot features" and "Z-resolution to XY-resolution ratio" as you entered while training the network. This will hopefully be easier in the next version.
