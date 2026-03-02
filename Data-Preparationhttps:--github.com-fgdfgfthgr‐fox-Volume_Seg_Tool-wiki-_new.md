@@ -1,5 +1,5 @@
 # Tools
-[Microscopy Image Browser](https://mib.helsinki.fi/index.html) is the recommended tool for create and viewing data.
+[Microscopy Image Browser](https://mib.helsinki.fi/index.html) is the recommended tool for annotate and viewing data.
 
 [Fiji](https://imagej.net/software/fiji/) can be useful for doing post-segmentation processing and analysis.
 # What should the data be like?
