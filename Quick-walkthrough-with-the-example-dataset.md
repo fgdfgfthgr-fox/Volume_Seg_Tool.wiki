@@ -36,6 +36,8 @@ We tick training, validation and predict.
 ## Dataset Information
 Based on visual inspection of the data, a "Size to spot feature" of 100 is selected. Since 30/7.5=4, we enter 4 for the "Z-resolution to XY-resolution ratio".
 
+Note: **Remember these values!** If you ever want to use the trained model again, you will need to enter the same values for "Size to spot features" and "Z-resolution to XY-resolution ratio" that you entered during training.
+
 We do not have unsupervised learning sample, so we don't tick the "Enable Unsupervised Learning" option.
 ## Validation Settings
 Don't need to touch anything here.
