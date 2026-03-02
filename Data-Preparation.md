@@ -4,7 +4,7 @@
 [Fiji](https://imagej.net/software/fiji/) can be useful for doing post-segmentation processing and analysis.
 # What should the data be like?
 ## Training and Validation Images
-8bit or 16bit greyscale 3D tif images, preferably normalized (contrast enhanced).
+8-bit(0-255) or 16-bit(0-65535) greyscale 3D images, in tiff (preferred), hdf or mrc format. Preferably normalized (contrast enhanced).
 
 Can have isotropic or anisotropic resolution. But xy dimension should have the same resolution.
 
