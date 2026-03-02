@@ -1,3 +1,5 @@
+**Advanced user only, you can safely skips this part of wiki if it's the first time you are using VST!**
+
 This tool use two csv files for storing the parameters of image augmentations. One for isotropic resolution dataset while the other one for anisotropic (default).
 
 # What's image augmentation?
