@@ -5,7 +5,7 @@ After installing this repository, you should notice several files already presen
 Here, I am going to demonstrate how to train the network with the image files in the Datasets/train folder, validate the training process with the image files in the Datasets/val folder, and predict the mitochondria from images in the Datasets/predict folder.
 
 # The example dataset
-[Microscopy Image Browser](https://mib.helsinki.fi/index.html) is the recommended tool for create and viewing data.
+[Microscopy Image Browser](https://mib.helsinki.fi/index.html) is the recommended tool for annotating and viewing data.
 
 The example dataset is a scale down version of the [Kasthuri++ Mitochondria Segmentation Dataset](https://casser.io/connectomics/). Mitochondria annotations of the dense mammalian neuropil from somatosensory cortex, acquired using serial section electron microscopy (ssEM).
 
@@ -23,9 +23,9 @@ You might have noticed the image.tif in the predict folder is exactly the same a
 
 Mid-visualiser Data:
 
-![Mid-visualiser Data](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/9854faee-3648-4da8-9033-88694bd8f521)
+<img width="1597" height="978" alt="image" src="https://github.com/user-attachments/assets/b418bd9c-f0e6-4b18-a453-c9d7238c08a3" />
 
-What we have here is a 256 x 256 x 32vx stack for visualising the network performance on the fly. This does not function as validation data.
+What we have here is a 160 x 160 x 48vx stack for visualising the network's output on the fly. This does not function as validation data.
 
 # Configuration:
 ## Segmentation Mode
@@ -34,7 +34,7 @@ We stay at Semantic Mode as our data does not differentiate between different mi
 We tick training, validation and predict.
 ![workflow boxes](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/7b13d2a0-6362-4a33-b5a1-a174ace3cbf2)
 ## Dataset Information
-Based on visual inspection of the data, a "Size to spot feature" of around 85 is selected. Since 30/7.5=4, we enter 4 for the "Z-resolution to XY-resolution ratio"
+Based on visual inspection of the data, a "Size to spot feature" of 1000 is selected. Since 30/7.5=4, we enter 4 for the "Z-resolution to XY-resolution ratio".
 
 We do not have unsupervised learning sample, so we don't tick the "Enable Unsupervised Learning" option.
 ## Validation Settings
@@ -45,9 +45,7 @@ The Training Duration can be left to short since it's just for demonstration. In
 ## Calculate Training Repeats and Epoches!
 Click on this button before continue.
 ## Model Architecture
-We choose "UNetResidual_(Recommended)" as it should be sufficient for our task.
-## Base Channel Count
-We can reduce the channel count to 4 as it's a simple task for demostation, and this will speed up the training. You can also click the "Automatically find the largest channel count" button, which will probably yield a much larger number.
+Don't need to touch anything here.
 ## Visualising training progress on the fly
 Tick the "Enable Visualisation" Box as we want to use the Mid-visualiser Data.
 ## Save Trained Model
