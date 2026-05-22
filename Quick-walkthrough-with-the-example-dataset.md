@@ -21,11 +21,6 @@ Validation Data:
 
 You might have noticed the image.tif in the predict folder is exactly the same as the image.tif in the val folder. This is fine as this dataset is only for example purpose.
 
-Mid-visualiser Data:
-
-<img src="https://github.com/user-attachments/assets/8b143755-20e3-4d14-8f83-9257c76a18d5" />
-
-What we have here is a 144 x 144 x 40vx stack for visualising the network's output on the fly. This does not function as validation data.
 
 # Configuration:
 ## Segmentation Mode
