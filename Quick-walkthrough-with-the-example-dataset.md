@@ -27,7 +27,7 @@ You might have noticed the image.tif in the predict folder is exactly the same a
 We stay at Semantic Mode as our data does not differentiate between different mitochondria.
 ## Workflows to enable
 We tick training, validation and predict.
-![workflow boxes](https://github.com/fgdfgfthgr-fox/Volume_Seg_Tool/assets/60460773/7b13d2a0-6362-4a33-b5a1-a174ace3cbf2)
+<img width="525" height="95" alt="image" src="https://github.com/user-attachments/assets/68ab9cc0-2e7a-4d76-b104-25538109e39d" />
 ## Dataset Information
 Based on visual inspection of the data, a "Size to spot feature" of 100 is selected. Since 30/7.5=4, we enter 4 for the "Z-resolution to XY-resolution ratio".
 
@@ -36,28 +36,27 @@ Note: **Remember these values!** If you ever want to use the trained model again
 We do not have unsupervised learning sample, so we don't tick the "Enable Unsupervised Learning" option.
 ## Validation Settings
 Don't need to touch anything here.
-## Training Setting
+## Training Settings
 We tick "Pairing positive and negative samples" since we do have large blank area in our training example.
 The Training Duration can be left to short since it's just for demonstration. In most other times you want to set to medium to long.
-## Calculate Training Repeats and Epoches!
+## Calculate Training Repeats and Epochs!
 Click on this button before continue.
 ## Model Architecture
 Don't need to touch anything here.
-## Visualising training progress on the fly
-Tick the "Enable Visualisation" Box as we want to use the Mid-visualiser Data.
 ## Save Trained Model
 Remember to set the model filename and path.
 
 **You don't need to touch the rest of settings as they are already configured for this example dataset.**
 
 # Start Workflow
-Click the "Start Workflow" button at the bottom of the GUI.
+Click the "Start!" button at the bottom of the GUI.
 
-You would not see anything happen in the GUI, but your terminal should show something like this:
+Wait for few seconds, and the live output should show something like this:
 
-<img src="https://github.com/user-attachments/assets/8a3f83a7-ac81-48bb-8ff5-3b12ab6f1f7c" />
+<img width="1082" height="273" alt="image" src="https://github.com/user-attachments/assets/2354fc32-de3c-48a5-a2fb-9b373a21c035" />
 
 The network has been created and is training. A web browser page should also automatically opens up for the Tensorboard, but if it doesn't, you could just open http://localhost:6006/ by yourself.
+If the page says "Problem loading page", just try refresh it.
 
 On Tensorboard, you should see figures like this:
 
